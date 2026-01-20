@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Copy Project &apos;S2SecurityJdbc&apos;" description="Copy Project &apos;S2SecurityJdbc&apos;" destination="D:/SpringRest" element="/S2SecurityJdbc" flags="7" id="org.eclipse.ltk.core.refactoring.copyproject.resource" name="S3SecurityOAuth" stamp="1767346950356"/>&#x0A;<refactoring comment="Copy Project &apos;S2SecurityJdbc&apos;" description="Copy Project &apos;S2SecurityJdbc&apos;" destination="D:/SpringRest" element="/S2SecurityJdbc" flags="7" id="org.eclipse.ltk.core.refactoring.copyproject.resource" name="S4SecurityJwt" stamp="1767352283114"/>
+</session>

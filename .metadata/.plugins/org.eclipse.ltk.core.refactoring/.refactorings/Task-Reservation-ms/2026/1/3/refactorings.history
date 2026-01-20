@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy package &apos;com.ey.feignclients&apos; to &apos;Milestone-Customer/src/main/java/com.ey&apos;&#x0D;&#x0A;- Original project: &apos;Task-Reservation-ms&apos;&#x0D;&#x0A;- Destination element: &apos;Milestone-Customer/src/main/java/com.ey&apos;&#x0D;&#x0A;- Original element: &apos;Task-Reservation-ms/src/main/java/com.ey.feignclients&apos;" description="Copy package" destination="=Milestone-Customer/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.ey" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.ey.feignclients" flags="589830" fragments="1" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyPackages" stamp="1768564262063" version="1.0"/>
+</session>

@@ -1,0 +1,5 @@
+package com.ey.Repository;
+
+public interface ServiceRepository {
+
+}

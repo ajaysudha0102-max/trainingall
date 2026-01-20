@@ -1,0 +1,9 @@
+package com.ey.feignclients;
+
+import org.springframework.cloud.openfeign.FeignClient;
+
+@FeignClient(url="${service.url}", name="roomFeignClient", path="/api/services")
+
+public interface ServiceClient {
+
+}

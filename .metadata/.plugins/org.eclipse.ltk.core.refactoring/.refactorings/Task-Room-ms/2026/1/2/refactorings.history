@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;RoomResponse.java&apos; to &apos;Task-Reservation-ms/src/main/java/com.ey.dto.response&apos;&#x0D;&#x0A;- Original project: &apos;Task-Room-ms&apos;&#x0D;&#x0A;- Destination element: &apos;Task-Reservation-ms/src/main/java/com.ey.dto.response&apos;&#x0D;&#x0A;- Original element: &apos;com.ey.dto.response.RoomResponse.java&apos;" description="Copy compilation unit" destination="=Task-Reservation-ms/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.ey.dto.response" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.ey.dto.response{RoomResponse.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1767607066829" units="1" version="1.0"/>
+</session>

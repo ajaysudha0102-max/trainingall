@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;com.abc&apos; to &apos;com.ey.sbintro.abc&apos;&#x0D;&#x0A;- Original project: &apos;SBoot1Intro&apos;&#x0D;&#x0A;- Original element: &apos;SBoot1Intro/src/main/java/com.abc&apos;&#x0D;&#x0A;- Renamed element: &apos;SBoot1Intro/src/main/java/com.ey.sbintro.abc&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;com.abc&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.abc" name="com.ey.sbintro.abc" qualified="false" references="true" stamp="1766731670457" textual="false" version="1.0"/>
+</session>

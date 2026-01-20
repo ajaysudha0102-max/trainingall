@@ -1,0 +1,12 @@
+spring.application.name=Task-Reservation-ms
+
+
+server.port=8081
+room.service.url=http://localhost:8082
+spring.datasource.url=jdbc:mysql://localhost:3306/milestonedb
+spring.datasource.username=root
+spring.datasource.password=root
+
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
